@@ -22,7 +22,7 @@
   "devDependencies": {
     "@vercel/ncc": "^0.45.0",
     "@vitest/coverage-v8": "^5.1.1",
-    "vitest": "^5.1.1",
+    "vitest": "^5.1.2",
     "yaml": "^2.9.0"
   },
   "engines": {
